@@ -1,0 +1,11 @@
+﻿langchain
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+ragas
+datasets
+langsmith
+pypdf
+python-dotenv
